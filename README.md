@@ -44,7 +44,7 @@ KernelSU / SukiSU Ultra / KSU-Next 等支持模块更新描述的管理器可据
   "version": "1.0.0",
   "versionCode": 10000,
   "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/<id>.zip",
-  "changelog": "https://raw.githubusercontent.com/Analytical-CN/CurrentRoot-Modules/main/CHANGELOG.md"
+  "changelog": "https://cdn.jsdelivr.net/gh/Analytical-CN/CurrentRoot-Modules@main/CHANGELOG.md"
 }
 ```
 
