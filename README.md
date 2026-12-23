@@ -1,27 +1,42 @@
 # Current Root 模块
 
-Current Root 的独立提权模块包（KernelSU 类管理器路线），每个模块对应一个机型与内核。
+Current Root 的独立提权模块包（KernelSU 类管理器路线），每个模块对应机型与内核。
 
-模块包是标准 zip：包内 `module.prop` 声明机型/内核匹配规则、入口与 `updateJson`，在 Current Root App「模块」页导入后，
-一键开启时按当前机型自动匹配同步执行。`module.prop` 的 `updateJson` 指向本仓库最新 Release 的 `update_<id>.json`，
-KernelSU / SukiSU Ultra / KSU-Next 等支持模块更新描述的管理器可据此在线更新。
+模块包是标准 zip：包内 `module.prop` 声明机型/内核匹配规则、骨架协议 `spec=`（标准条 id）与 `updateJson`，只含数据与物料（不含流程脚本）；
+在 Current Root App「模块」页导入后，一键开启时按当前机型自动匹配，由骨架按 `spec=` 执行标准条对应的通用提权链。
+`module.prop` 的 `updateJson` 指向本仓库对应模块的**固定空间**，KernelSU / SukiSU Ultra / KSU-Next 等支持模块更新描述的管理器与 App 内置镜像下载器可据此在线更新。
 
 > 本仓库只发布模块包（载荷/脚本/更新描述），不包含 Current Root App 本体。
 > GPL 合规材料（二进制补丁与修改说明）见 [Analytical-CN/CurrentRoot-GPL](https://github.com/Analytical-CN/CurrentRoot-GPL)。
 
-## 支持的模块
+## 固定空间（每模块一个固定 Release）
 
-| 模块 | ID | 适配机型 / 内核 | 下载（最新版） | 机制摘要 |
+每个模块在本仓库拥有固定的发布空间，URL 永久稳定（版本升级时原地替换资产，不需要改链接）：
+
+- 固定 tag：`mod-<id>`
+- 固定资产：`<id>.zip`、`update_<id>.json`
+- 固定直链：
+  - `updateJson=https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/update_<id>.json`
+  - `zipUrl=https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/<id>.zip`
+- 仓库根 `CF.config`：镜像表（`名称|URL模板|超时秒`），App 内置并自动刷新维护；镜像只代理 GitHub / GitHubusercontent 地址，非 GitHub 地址直连。
+
+## 模块列表
+
+| 模块 | ID | 适配机型 / 内核 | 固定空间 tag | updateJson |
 |---|---|---|---|---|
-| GhostLock 路线3（iQOO Neo3） | `route3` | iQOO Neo3（V1981A / PD1981）· 内核 `4.19.125-perf+*` | [route3.zip](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/route3.zip) | CVE-2026-43499 内核提权 + KernelSU 模块直授 su（`builtin=route3`） |
-| ExtractKit（荣耀 GT Pro） | `extractkit` | 荣耀 GT Pro（PPG-AN00 / PPG_AN00）· 内核 `6.6.118-android15-8-g554929766a0d*` | [extractkit.zip](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/extractkit.zip) | CVE-2026-98260 uid0 + ksu_stage（`builtin=extractkit`） |
-| 一加 Ace 3V 一键提权 | `ace3v_kkk` | 一加 Ace 3V（PJF110）· 内核 `6.1.157*` | [ace3v_kkk.zip](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/ace3v_kkk.zip) | KKK timer 内核漏洞 + KernelSU late-load；无管理器时兜底安装内置 SukiSU Ultra |
+| GhostLock 路线3（iQOO Neo3） | `route3` | iQOO Neo3（V1981A / PD1981）· 内核 `4.19.125-perf+*` | `mod-route3` | [update_route3.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/update_route3.json) |
+| ExtractKit（荣耀 GT Pro） | `extractkit` | 荣耀 GT Pro（PPG-AN00 / PPG_AN00）· 内核 `6.6.118-android15-8-g554929766a0d*` | `mod-extractkit` | [update_extractkit.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-extractkit/update_extractkit.json) |
+| 一加 Ace 3V 一键提权 | `ace3v_kkk` | 一加 Ace 3V（PJF110）· 内核 `6.1.157*` | `mod-ace3v_kkk` | [update_ace3v_kkk.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ace3v_kkk/update_ace3v_kkk.json) |
+| GhostLock 预置偏移（6.1.145 通用） | `gl_61145` | 内核 `6.1.145-android14-11-maybe-dirty*` | `mod-gl_61145` | [update_gl_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-gl_61145/update_gl_61145.json) |
+| ic-timer 定时器提权（vivo/iQOO 6.1.145） | `ic_timer_61145` | 内核 `6.1.145*` | `mod-ic_timer_61145` | [update_ic_timer_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ic_timer_61145/update_ic_timer_61145.json) |
+| CVE-2026-98260 提权（iQOO Neo10 Pro+） | `cve98260_66127` | 内核 `6.6.127*`（按管理器分发 5 个载荷变体） | `mod-cve98260_66127` | [update_cve98260_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-cve98260_66127/update_cve98260_66127.json) |
+| own127 提权（vivo X200 Pro/Ultra 6.6.127） | `own127_x200_66127` | 内核 `6.6.127-android15-8-g3b723d0e8507-abogki558077879*` | `mod-own127_x200_66127` | [update_own127_x200_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_x200_66127/update_own127_x200_66127.json) |
+| own127 提权（vivo/iQOO 6.6.127 neo10） | `own127_neo10_66127` | 内核 `6.6.127-android15-8-g24b70dd1cb81-abogki543702391*` | `mod-own127_neo10_66127` | [update_own127_neo10_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_neo10_66127/update_own127_neo10_66127.json) |
 
 ## 安装
 
-1. 按上表下载对应机型的 zip（或到 [Releases](../../releases/latest) 选对应文件）。
-2. 在 Current Root App 的「模块」页点右下角「＋」导入。
-3. 首页点「一键开启」：App 先把已导入模块同步到设备，骨架按 `module.prop` 的 `model` / `kernel` 匹配本机并执行；
+1. 按上表下载对应机型的 `<id>.zip`，或在 Current Root App「模块」页点右下角「＋」导入本地 zip。
+2. 首页点「一键开启」：App 先把已导入模块同步到设备，骨架按 `module.prop` 的 `model` / `kernel` 匹配本机并执行；
    匹配不到不会执行（会列出已安装但不匹配的模块）。
 
 > 模块 zip 不是给 KSU/Magisk 管理器直接刷入的——里面没有 `customize.sh`，只由 Current Root App 导入执行。
@@ -29,27 +44,19 @@ KernelSU / SukiSU Ultra / KSU-Next 等支持模块更新描述的管理器可据
 
 ## 在线更新
 
-每个模块 `module.prop` 的 `updateJson`（均指向本仓库最新 Release 资产）：
-
-| 模块 | updateJson |
-|---|---|
-| `route3` | `https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/update_route3.json` |
-| `extractkit` | `https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/update_extractkit.json` |
-| `ace3v_kkk` | `https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/update_ace3v_kkk.json` |
-
-`update_<id>.json` 字段与 KernelSU 更新描述一致：
+每个模块 `updateJson` 固定指向自己的固定空间（见上表）；内容与 KernelSU 更新描述一致：
 
 ```json
 {
   "version": "1.0.0",
   "versionCode": 10000,
-  "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/latest/download/<id>.zip",
+  "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/<id>.zip",
   "changelog": "https://cdn.jsdelivr.net/gh/Analytical-CN/CurrentRoot-Modules@main/CHANGELOG.md"
 }
 ```
 
-每次发布一个 Release 挂全部模块包（`<id>.zip`）与更新描述（`update_<id>.json`），`latest/download` 直链始终有效；
-仓库内 [`updates/`](updates/) 另存一份同内容的更新描述，便于查看。
+App 端内置镜像下载器按 `CF.config` 并发测速选择最快可用镜像（GitHub 直连 / gh-proxy / fastgit 等）下载清单与模块包，
+并自动从 jsDelivr / 镜像刷新 `CF.config`（24 小时 TTL，失败保留旧值）。
 
 ## 风险声明
 
