@@ -19,6 +19,7 @@ Current Root 的独立提权模块包（KernelSU 类管理器路线），每个�
   - `updateJson=https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/update_<id>.json`
   - `zipUrl=https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/<id>.zip`
 - 仓库根 `CF.config`：镜像表（`名称|URL模板|超时秒`），App 内置并自动刷新维护；镜像只代理 GitHub / GitHubusercontent 地址，非 GitHub 地址直连。
+- 仓库根 `modules.json`：模块商店清单（全部已发布模块的 id / 名称 / 版本 / 机型 / 内核 / 大小 / sha256 / zipUrl / updateJson），App「模块」页「模块商店」据此在线下载并导入尚未拥有的模块。
 
 ## 模块列表
 
@@ -36,7 +37,8 @@ Current Root 的独立提权模块包（KernelSU 类管理器路线），每个�
 
 ## 安装
 
-1. 按上表下载对应机型的 `<id>.zip`，或在 Current Root App「模块」页点右下角「＋」导入本地 zip。
+1. 在 Current Root App「模块」页点「模块商店」（在线下载并导入，自动校验 id/versionCode 与 sha256），
+   或下载上表对应机型的 `<id>.zip` 后在「模块」页右下角「＋ 导入」本地 zip。
 2. 首页点「一键开启」：App 先把已导入模块同步到设备，骨架按 `module.prop` 的 `model` / `kernel` 匹配本机并执行；
    匹配不到不会执行（会列出已安装但不匹配的模块）。
 
