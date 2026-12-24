@@ -24,14 +24,15 @@ Current Root 的独立提权模块包（KernelSU 类管理器路线），每个�
 
 | 模块 | ID | 适配机型 / 内核 | 固定空间 tag | updateJson |
 |---|---|---|---|---|
-| GhostLock 路线3（iQOO Neo3） | `route3` | iQOO Neo3（V1981A / PD1981）· 内核 `4.19.125-perf+*` | `mod-route3` | [update_route3.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/update_route3.json) |
-| ExtractKit（荣耀 GT Pro） | `extractkit` | 荣耀 GT Pro（PPG-AN00 / PPG_AN00）· 内核 `6.6.118-android15-8-g554929766a0d*` | `mod-extractkit` | [update_extractkit.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-extractkit/update_extractkit.json) |
-| 一加 Ace 3V 一键提权 | `ace3v_kkk` | 一加 Ace 3V（PJF110）· 内核 `6.1.157*` | `mod-ace3v_kkk` | [update_ace3v_kkk.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ace3v_kkk/update_ace3v_kkk.json) |
-| GhostLock 预置偏移（6.1.145 通用） | `gl_61145` | 内核 `6.1.145-android14-11-maybe-dirty*` | `mod-gl_61145` | [update_gl_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-gl_61145/update_gl_61145.json) |
-| ic-timer 定时器提权（vivo/iQOO 6.1.145） | `ic_timer_61145` | 内核 `6.1.145*` | `mod-ic_timer_61145` | [update_ic_timer_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ic_timer_61145/update_ic_timer_61145.json) |
-| CVE-2026-98260 提权（iQOO Neo10 Pro+） | `cve98260_66127` | 内核 `6.6.127*`（按管理器分发 5 个载荷变体） | `mod-cve98260_66127` | [update_cve98260_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-cve98260_66127/update_cve98260_66127.json) |
-| own127 提权（vivo X200 Pro/Ultra 6.6.127） | `own127_x200_66127` | 内核 `6.6.127-android15-8-g3b723d0e8507-abogki558077879*` | `mod-own127_x200_66127` | [update_own127_x200_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_x200_66127/update_own127_x200_66127.json) |
-| own127 提权（vivo/iQOO 6.6.127 neo10） | `own127_neo10_66127` | 内核 `6.6.127-android15-8-g24b70dd1cb81-abogki543702391*` | `mod-own127_neo10_66127` | [update_own127_neo10_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_neo10_66127/update_own127_neo10_66127.json) |
+| PD1981 43499 | `route3` | iQOO Neo3（V1981A / PD1981）· 内核 `4.19.125-perf+*` | `mod-route3` | [update_route3.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/update_route3.json) |
+| PPG-AN00 98260 | `extractkit` | 荣耀 GT Pro（PPG-AN00 / PPG_AN00）· 内核 `6.6.118-android15-8-g554929766a0d*` | `mod-extractkit` | [update_extractkit.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-extractkit/update_extractkit.json) |
+| PPG-AN00 99235 | `ek99235` | 荣耀 GT Pro（PPG-AN00 / PPG_AN00）· 内核 `6.6.118-android15-8-g554929766a0d*` | `mod-ek99235` | [update_ek99235.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ek99235/update_ek99235.json) |
+| PJF110 98260 | `ace3v_kkk` | 一加 Ace 3V（PJF110）· 内核 `6.1.157*` | `mod-ace3v_kkk` | [update_ace3v_kkk.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ace3v_kkk/update_ace3v_kkk.json) |
+| 6.1.145 43499 | `gl_61145` | 内核 `6.1.145-android14-11-maybe-dirty*` | `mod-gl_61145` | [update_gl_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-gl_61145/update_gl_61145.json) |
+| 6.1.145 98260 | `ic_timer_61145` | 内核 `6.1.145*` | `mod-ic_timer_61145` | [update_ic_timer_61145.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ic_timer_61145/update_ic_timer_61145.json) |
+| 6.6.127 98260 cve98260 | `cve98260_66127` | 内核 `6.6.127*`（按管理器分发 5 个载荷变体） | `mod-cve98260_66127` | [update_cve98260_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-cve98260_66127/update_cve98260_66127.json) |
+| 6.6.127 98260 own127-x200 | `own127_x200_66127` | 内核 `6.6.127-android15-8-g3b723d0e8507-abogki558077879*` | `mod-own127_x200_66127` | [update_own127_x200_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_x200_66127/update_own127_x200_66127.json) |
+| 6.6.127 98260 own127-neo10 | `own127_neo10_66127` | 内核 `6.6.127-android15-8-g24b70dd1cb81-abogki543702391*` | `mod-own127_neo10_66127` | [update_own127_neo10_66127.json](https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-own127_neo10_66127/update_own127_neo10_66127.json) |
 
 ## 安装
 
