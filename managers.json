@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "repo": "Analytical-CN/CurrentRoot-Modules",
+  "note": "常见 KSU 类管理器清单：App 经 CF.config 镜像拉取仓库 main 根 managers.json；APK 地址同为 GitHub Release，经镜像通道下载并静默安装。更新版本请同步改 apkUrl/size/sha256/version/versionCode。",
+  "managers": [
+    {
+      "id": "kernelsu",
+      "name": "KernelSU",
+      "pkg": "me.weishu.kernelsu",
+      "repo": "tiann/KernelSU",
+      "version": "v3.3.2",
+      "versionCode": 32767,
+      "size": 14877611,
+      "sha256": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790",
+      "apkUrl": "https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk",
+      "description": "KernelSU 官方 · 内核级 root 标准版"
+    },
+    {
+      "id": "kernelsu_next",
+      "name": "KernelSU-Next",
+      "pkg": "com.rifsxd.ksunext",
+      "repo": "KernelSU-Next/KernelSU-Next",
+      "version": "v3.4.2",
+      "versionCode": 33355,
+      "size": 16682167,
+      "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+      "apkUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk",
+      "description": "KernelSU 分支 · SUSFS / LKM 跟进更活跃"
+    },
+    {
+      "id": "sukisu_nova",
+      "name": "SukiSU Nova",
+      "pkg": "com.sukisu.nova",
+      "repo": "SukiSU-Nova/SukiSU-Nova",
+      "version": "v3.0.0",
+      "versionCode": 35000,
+      "size": 12016450,
+      "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85",
+      "apkUrl": "https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
+      "description": "SukiSU Nova（原 SukiSU-Ultra）· KPM / NyaZygisk / SUSFS 控制"
+    },
+    {
+      "id": "bakasu",
+      "name": "BakaSU",
+      "pkg": "com.resukisu.resukisu",
+      "repo": "Baka-SU/BakaSU",
+      "version": "v1.0.0",
+      "versionCode": 35341,
+      "size": 22513068,
+      "sha256": "2822ee1a5d7dcd99edcd48be2adfb242ce7fc0782381e43567ad2e741c4b8f2a",
+      "apkUrl": "https://github.com/Baka-SU/BakaSU/releases/download/v1.0.0/BakaSU_v1.0.0_35341-universal-release.apk",
+      "description": "SukiSU 分支（原 ReSukiSU）· 去掉内置 KPM，主打稳定"
+    },
+    {
+      "id": "kazesu",
+      "name": "KazeSU",
+      "pkg": "com.kazesu.manager",
+      "repo": "KazeSU/KazeSU",
+      "version": "v1.0.2",
+      "versionCode": 35418,
+      "size": 26041876,
+      "sha256": "35f50691f6d2e54f0591ed5097ef58ce503467ddecbff3a15e2fa318baa1f08a",
+      "apkUrl": "https://github.com/KazeSU/KazeSU/releases/download/v1.0.2/KazeSU_v1.0.2_35418-universal-release.apk",
+      "description": "SukiSU 系分支 · 每应用配置 / 内置 Zygisk"
+    },
+    {
+      "id": "makosu",
+      "name": "MakoSU",
+      "pkg": "com.makosu.manager",
+      "repo": "Spring-bulid/MakoSU",
+      "version": "v4.1.9",
+      "versionCode": 40900,
+      "size": 12817275,
+      "sha256": "037610d4baaaf3713bbd4843e3a94cf0c4e4e1a554a8ea1bb7fc8ee553d76a5d",
+      "apkUrl": "https://github.com/Spring-bulid/MakoSU/releases/download/v4.1.9/MakoSU_v4.1.9_40900-release.apk",
+      "description": "基于 SukiSU Ultra · KMI 精确匹配，防错误加载变砖"
+    },
+    {
+      "id": "yukisu",
+      "name": "YukiSU",
+      "pkg": "org.rouyashiki.yukisu",
+      "repo": "Rouyashiki/YukiSU",
+      "version": "v1.9.0",
+      "versionCode": 10745,
+      "size": 13791045,
+      "sha256": "ddb95876a343442730786c19241d0e575baebe4d1711506f5305adea319eed73",
+      "apkUrl": "https://github.com/Rouyashiki/YukiSU/releases/download/v1.9.0/YukiSU_v1.9.0_10745-arm64-v8a-release.apk",
+      "description": "SukiSU-Ultra 分支 · 管理器 C++ 重写 / 外部 MetaModule"
+    },
+    {
+      "id": "apatch",
+      "name": "APatch",
+      "pkg": "me.bmax.apatch",
+      "repo": "bmax121/APatch",
+      "version": "11307",
+      "versionCode": 11307,
+      "size": 7415690,
+      "sha256": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5",
+      "apkUrl": "https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk",
+      "description": "APatch · 内核 patch（KernelPatch），原生 KPM"
+    },
+    {
+      "id": "magisk",
+      "name": "Magisk",
+      "pkg": "com.topjohnwu.magisk",
+      "repo": "topjohnwu/Magisk",
+      "version": "v31.1",
+      "versionCode": 31100,
+      "size": 10679283,
+      "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+      "apkUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
+      "description": "Magisk 官方 · 用户态 root（非内核 KSU 方案）"
+    }
+  ]
+}

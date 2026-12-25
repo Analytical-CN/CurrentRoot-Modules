@@ -20,6 +20,7 @@ Current Root 的独立提权模块包（KernelSU 类管理器路线），每个�
   - `zipUrl=https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-<id>/<id>.zip`
 - 仓库根 `CF.config`：镜像表（`名称|URL模板|超时秒`），App 内置并自动刷新维护；镜像只代理 GitHub / GitHubusercontent 地址，非 GitHub 地址直连。
 - 仓库根 `modules.json`：模块商店清单（全部已发布模块的 id / 名称 / 版本 / 机型 / 内核 / 大小 / sha256 / zipUrl / updateJson），App「模块」页「模块商店」据此在线下载并导入尚未拥有的模块。
+- 仓库根 `managers.json`：常见 KSU 类管理器清单（id / 名称 / 包名 / 仓库 / 版本 / apkUrl / 大小 / sha256 / 说明，KernelSU、KernelSU-Next、SukiSU Nova、BakaSU、KazeSU、MakoSU、YukiSU、APatch、Magisk）；App 首页「当前内核管理器」浮窗经镜像拉取，未安装的可直接点条目下载安装。
 
 ## 模块列表
 
