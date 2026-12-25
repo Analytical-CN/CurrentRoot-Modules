@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "Analytical-CN/CurrentRoot-Modules",
-  "note": "常见 KSU 类管理器清单：App 经 CF.config 镜像拉取仓库 main 根 managers.json；APK 地址同为 GitHub Release，经镜像通道下载并安装（有 shell 走 uid2000 pm install 静默，无 shell 弹系统安装确认）。字段：id/name/pkg/repo/version/versionCode/apkUrl/size/sha256/description；branch=内核分支（同分支才可用同一内核 ko）；uapi=管理器 APK 的 UAPI 版本（仅同分支且与模块 ksu_uapi 匹配时自动选用，0/缺省=未知）；installedOnly=仓库已下架仅识别已安装（无 apkUrl 不可下载）。同 pkg 可多条（内核 UAPI 不同选对应版本）。",
+  "note": "常见 KSU 类管理器清单：App 经 CF.config 镜像拉取仓库 main 根 managers.json；APK 地址同为 GitHub Release，经镜像通道下载并安装（有 shell 走 uid2000 pm install 静默，无 shell 弹系统安装确认）。字段：id/name/pkg/repo/version/versionCode/apkUrl/size/sha256/description；branch=内核分支（同分支才可用同一内核 ko）；uapi=管理器 APK 的 UAPI 版本（仅同分支且与模块 ksu_uapi 匹配时自动选用，0/缺省=未知）；installedOnly=仓库已下架仅识别已安装（无 apkUrl 不可下载，字段保留）。同 pkg 可多条（内核 UAPI 不同选对应版本）。内核 UAPI 6 专用管理器为 SukiSU Ultra（com.sukisu.ultra，uapi=6），APK 自托管于本仓库固定空间 mgr-sukisu_ultra；其余 UAPI 按 KernelSU 条目选。",
   "managers": [
     {
       "id": "kernelsu",
@@ -140,11 +140,14 @@
       "name": "SukiSU Ultra",
       "pkg": "com.sukisu.ultra",
       "repo": "SukiSU-Ultra/SukiSU-Ultra",
-      "version": "",
-      "versionCode": 0,
-      "installedOnly": true,
-      "description": "SukiSU Ultra（仓库已下架，仅识别已安装；已装即可选用）",
-      "branch": "sukisu"
+      "version": "v4.3.0-r2",
+      "versionCode": 41150,
+      "size": 20131351,
+      "sha256": "6fe64e7bcf9fd768c58f46afea2f27ee9fb85d2783472a7e81334df21e700636",
+      "apkUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mgr-sukisu_ultra/sukisu_ultra.apk",
+      "description": "SukiSU Ultra · 内核 UAPI 6 专用管理器（与 UAPI6 内核 ko 精确匹配）",
+      "branch": "sukisu",
+      "uapi": 6
     }
   ]
 }
