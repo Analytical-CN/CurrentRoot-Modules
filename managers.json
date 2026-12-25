@@ -42,7 +42,8 @@
       "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
       "apkUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk",
       "description": "KernelSU 分支 · SUSFS / LKM 跟进更活跃",
-      "branch": "ksunext"
+      "branch": "ksunext",
+      "uapi": 5
     },
     {
       "id": "sukisu_nova",
@@ -55,7 +56,8 @@
       "sha256": "1202adb835a64d8b3df703da7884a2966f8728c131cffb29fb5f48d31d81ac85",
       "apkUrl": "https://github.com/SukiSU-Nova/SukiSU-Nova/releases/download/v3.0.0/SukiSU_Nova_v3.0.0_35000-arm64-v8a-release.apk",
       "description": "SukiSU Nova（原 SukiSU-Ultra）· KPM / NyaZygisk / SUSFS 控制",
-      "branch": "sukisu"
+      "branch": "sukisu",
+      "uapi": 6
     },
     {
       "id": "bakasu",
@@ -68,7 +70,8 @@
       "sha256": "2822ee1a5d7dcd99edcd48be2adfb242ce7fc0782381e43567ad2e741c4b8f2a",
       "apkUrl": "https://github.com/Baka-SU/BakaSU/releases/download/v1.0.0/BakaSU_v1.0.0_35341-universal-release.apk",
       "description": "SukiSU 分支（原 ReSukiSU）· 去掉内置 KPM，主打稳定",
-      "branch": "sukisu"
+      "branch": "sukisu",
+      "uapi": 7
     },
     {
       "id": "kazesu",
@@ -81,7 +84,8 @@
       "sha256": "35f50691f6d2e54f0591ed5097ef58ce503467ddecbff3a15e2fa318baa1f08a",
       "apkUrl": "https://github.com/KazeSU/KazeSU/releases/download/v1.0.2/KazeSU_v1.0.2_35418-universal-release.apk",
       "description": "SukiSU 系分支 · 每应用配置 / 内置 Zygisk",
-      "branch": "sukisu"
+      "branch": "sukisu",
+      "uapi": 7
     },
     {
       "id": "makosu",
@@ -94,7 +98,8 @@
       "sha256": "037610d4baaaf3713bbd4843e3a94cf0c4e4e1a554a8ea1bb7fc8ee553d76a5d",
       "apkUrl": "https://github.com/Spring-bulid/MakoSU/releases/download/v4.1.9/MakoSU_v4.1.9_40900-release.apk",
       "description": "基于 SukiSU Ultra · KMI 精确匹配，防错误加载变砖",
-      "branch": "sukisu"
+      "branch": "sukisu",
+      "uapi": 2
     },
     {
       "id": "yukisu",
@@ -107,7 +112,8 @@
       "sha256": "ddb95876a343442730786c19241d0e575baebe4d1711506f5305adea319eed73",
       "apkUrl": "https://github.com/Rouyashiki/YukiSU/releases/download/v1.9.0/YukiSU_v1.9.0_10745-arm64-v8a-release.apk",
       "description": "SukiSU-Ultra 分支 · 管理器 C++ 重写 / 外部 MetaModule",
-      "branch": "sukisu"
+      "branch": "sukisu",
+      "uapi": 6
     },
     {
       "id": "apatch",
