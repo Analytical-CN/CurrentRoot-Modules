@@ -1,5 +1,13 @@
 # 变更记录
 
+## SukiSU Ultra UAPI 6 管理器镜像（2026-12-26）
+
+- 新增管理器固定空间 `mgr-<id>`：`mgr-sukisu_ultra` 挂 `sukisu_ultra.apk`
+  （SukiSU Ultra v4.3.0-r2 / 41150，管理器 UAPI 6）。
+- 仓库根 `managers.json`：`sukisu_ultra` 从「已下架仅识别」恢复为可下载条目
+  （uapi=6、size/sha256、apkUrl 指向 `mgr-sukisu_ultra`）；内核 UAPI 6 的模块（route3）
+  自动使用 SukiSU Ultra，其余仍按 KernelSU 条目按 UAPI 选版本。
+
 ## 模块显示名规范 + ek99235（2026-12-24）
 
 - 新增模块显示名软规定：`name` = `<设备型号> <CVE 数字>`（机型专用优先机型代号，如 `PPG-AN00 99235`）；
