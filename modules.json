@@ -141,17 +141,17 @@
     {
       "id": "route3",
       "name": "PD1981 43499",
-      "version": "1.0.2",
-      "versionCode": 10002,
+      "version": "1.0.3",
+      "versionCode": 10003,
       "author": "Analytical-CN",
-      "description": "iQOO Neo3（V1981A / PD1981 · 内核 4.19.125-perf+）：CVE-2026-43499 临时 root + KernelSU。",
+      "description": "iQOO Neo3（V1981A / PD1981 · 内核 4.19.125-perf+）：CVE-2026-43499 临时 root + KernelSU；Permissive 链，收尾将 getenforce 伪装为 Enforcing。",
       "cve": "CVE-2026-43499",
       "model": "V1981A|PD1981",
       "kernel": "4.19.125-perf+*",
       "spec": "cve-2026-43499-route3",
       "strategy": "spec",
-      "size": 4090437,
-      "sha256": "cdc94a895b61570918816fdc4128e7336bd300bcc87cbe3dd38a911f1e2b2720",
+      "size": 4091312,
+      "sha256": "7ddde0cb746fbbd6c37f64a4af2d5f3012054ad39e9a3e5919ca596de501ca03",
       "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/route3.zip",
       "updateJson": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/update_route3.json"
     }
