@@ -1,5 +1,13 @@
 # 变更记录
 
+## SukiSU Ultra UAPI 5 管理器镜像（2026-12-29）
+
+- 新增管理器固定空间 `mgr-sukisu_ultra_421`：挂 `sukisu_ultra_421.apk`
+  （SukiSU Ultra v4.2.1 / 41001，管理器 UAPI 5，未修改原包，sha256 `cd4945d3…340d6f`）。
+- 仓库根 `managers.json`：新增 `sukisu_ultra_421` 条目（uapi=5、size/sha256、
+  apkUrl 指向 `mgr-sukisu_ultra_421`），与 `sukisu_ultra`（uapi=6）同包名并行收录；
+  管理器清单同步为最新 19 条（含各分支旧 UAPI 版本回填）。
+
 ## SukiSU Ultra UAPI 6 管理器镜像（2026-12-26）
 
 - 新增管理器固定空间 `mgr-<id>`：`mgr-sukisu_ultra` 挂 `sukisu_ultra.apk`

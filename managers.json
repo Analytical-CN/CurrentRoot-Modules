@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repo": "Analytical-CN/CurrentRoot-Modules",
-  "note": "常见 KSU 类管理器清单：App 经 CF.config 镜像拉取仓库 main 根 managers.json；APK 地址同为 GitHub Release，经镜像通道下载并安装（有 shell 走 uid2000 pm install 静默，无 shell 弹系统安装确认）。字段：id/name/pkg/repo/version/versionCode/apkUrl/size/sha256/description；branch=内核分支（同分支才可用同一内核 ko）；uapi=管理器 APK 的 UAPI 版本（仅同分支且与模块 ksu_uapi 匹配时自动选用，0/缺省=未知）；installedOnly=仓库已下架仅识别已安装（无 apkUrl 不可下载，字段保留）。同 pkg 可多条（内核 UAPI 不同选对应版本）。内核 UAPI 6 专用管理器为 SukiSU Ultra（com.sukisu.ultra，uapi=6），APK 自托管于本仓库固定空间 mgr-sukisu_ultra；其余 UAPI 按 KernelSU 条目选。",
+  "note": "常见 KSU 类管理器清单（App 按 uapi 分组展示，同组内按分支固定顺序=清单顺序）：App 经 CF.config 镜像拉取仓库 main 根 managers.json；APK 地址同为 GitHub Release，经镜像通道下载并安装（有 shell 走 uid2000 pm install 静默，无 shell 弹系统安装确认）。字段：id/name/pkg/repo/version/versionCode/apkUrl/size/sha256/description；branch=内核分支（同分支才可用同一内核 ko）；uapi=管理器 APK 的 UAPI 版本（仅内核 ko UAPI 精确相等才配对；0/缺省=未知，APatch/Magisk 归入「无 UAPI」组）；installedOnly=仓库已下架仅识别已安装（无 apkUrl 不可下载，字段保留）。同 pkg 可多条（同一分支不同 UAPI 版本，安装会覆盖同包名旧版）。缺口：SukiSU Ultra UAPI 2 旧版 release 随仓库更名隐藏、无官方资产（UAPI 5 的 v4.2.1 已自托管 mgr-sukisu_ultra_421）；OriginSU/KazeSU legacy UAPI 2（v4.2.0-rc1）仅 tag 无 release 资产。",
   "managers": [
     {
       "id": "kernelsu",
@@ -32,6 +32,20 @@
       "uapi": 5
     },
     {
+      "id": "kernelsu_330",
+      "name": "KernelSU",
+      "pkg": "me.weishu.kernelsu",
+      "repo": "tiann/KernelSU",
+      "version": "v3.3.0",
+      "versionCode": 32601,
+      "size": 10777987,
+      "sha256": "c197060ecb89702e7d54a4c95e29cf5e8d97369bbbb436979ab7fd6bcde7b077",
+      "apkUrl": "https://github.com/tiann/KernelSU/releases/download/v3.3.0/KernelSU_v3.3.0_32601-release.apk",
+      "description": "KernelSU 官方 · 内核 UAPI 2 对应版本（v3.3.0）",
+      "branch": "kernelsu",
+      "uapi": 2
+    },
+    {
       "id": "kernelsu_next",
       "name": "KernelSU-Next",
       "pkg": "com.rifsxd.ksunext",
@@ -46,6 +60,34 @@
       "uapi": 5
     },
     {
+      "id": "ksunext_340",
+      "name": "KernelSU-Next",
+      "pkg": "com.rifsxd.ksunext",
+      "repo": "KernelSU-Next/KernelSU-Next",
+      "version": "v3.4.0",
+      "versionCode": 33294,
+      "size": 11857955,
+      "sha256": "50339a93c0f812b8a72c1a387a1b441891e3df0f20b2d9daf80fd798d04b3de8",
+      "apkUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.0/KernelSU_Next_v3.4.0_33294-release.apk",
+      "description": "KernelSU-Next · 内核 UAPI 4 对应版本（v3.4.0）",
+      "branch": "ksunext",
+      "uapi": 4
+    },
+    {
+      "id": "ksunext_330",
+      "name": "KernelSU-Next",
+      "pkg": "com.rifsxd.ksunext",
+      "repo": "KernelSU-Next/KernelSU-Next",
+      "version": "v3.3.0",
+      "versionCode": 33214,
+      "size": 10209942,
+      "sha256": "fd0b12385c98fe9d5f4f1257b5f184e55c74c1376637507df0718305f5d7a924",
+      "apkUrl": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.3.0/KernelSU_Next_v3.3.0_33214-release.apk",
+      "description": "KernelSU-Next · 内核 UAPI 2 对应版本（v3.3.0）",
+      "branch": "ksunext",
+      "uapi": 2
+    },
+    {
       "id": "sukisu_nova",
       "name": "SukiSU Nova",
       "pkg": "com.sukisu.nova",
@@ -58,6 +100,34 @@
       "description": "SukiSU Nova（原 SukiSU-Ultra）· KPM / NyaZygisk / SUSFS 控制",
       "branch": "sukisu",
       "uapi": 6
+    },
+    {
+      "id": "sukisu_ultra",
+      "name": "SukiSU Ultra",
+      "pkg": "com.sukisu.ultra",
+      "repo": "SukiSU-Ultra/SukiSU-Ultra",
+      "version": "v4.3.0-r2",
+      "versionCode": 41150,
+      "size": 20131351,
+      "sha256": "6fe64e7bcf9fd768c58f46afea2f27ee9fb85d2783472a7e81334df21e700636",
+      "apkUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mgr-sukisu_ultra/sukisu_ultra.apk",
+      "description": "SukiSU Ultra · 内核 UAPI 6 专用管理器（与 UAPI6 内核 ko 精确匹配）",
+      "branch": "sukisu",
+      "uapi": 6
+    },
+    {
+      "id": "sukisu_ultra_421",
+      "name": "SukiSU Ultra",
+      "pkg": "com.sukisu.ultra",
+      "repo": "SukiSU-Ultra/SukiSU-Ultra",
+      "version": "v4.2.1",
+      "versionCode": 41001,
+      "size": 17251029,
+      "sha256": "cd4945d3f4491ea2869ed374887202c85154a86205dd04d81991bf4dc4340d6f",
+      "apkUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mgr-sukisu_ultra_421/sukisu_ultra_421.apk",
+      "description": "SukiSU Ultra · 内核 UAPI 5 对应版本（v4.2.1，自托管原包）",
+      "branch": "sukisu",
+      "uapi": 5
     },
     {
       "id": "bakasu",
@@ -88,6 +158,48 @@
       "uapi": 7
     },
     {
+      "id": "kazesu_100",
+      "name": "KazeSU",
+      "pkg": "com.kazesu.manager",
+      "repo": "KazeSU/KazeSU",
+      "version": "v1.0.0",
+      "versionCode": 35045,
+      "size": 22814228,
+      "sha256": "b9414a88eced215627b4dc1725f61ee1804a99df7425dcacc63ab740b9bd2d85",
+      "apkUrl": "https://github.com/KazeSU/KazeSU/releases/download/v1.0.0/KazeSU_v1.0.0_35045-universal-release.apk",
+      "description": "KazeSU · 内核 UAPI 6 对应版本（主线 v1.0.0）",
+      "branch": "sukisu",
+      "uapi": 6
+    },
+    {
+      "id": "originsu_425",
+      "name": "OriginSU",
+      "pkg": "com.originsu.manager",
+      "repo": "KazeSU/KazeSU",
+      "version": "v4.2.5",
+      "versionCode": 35292,
+      "size": 20844568,
+      "sha256": "f71b5996d8f0ac6635ff8a34f036384111b428296e62ba3f3aeab3833de5cff2",
+      "apkUrl": "https://github.com/KazeSU/KazeSU/releases/download/v4.2.5/OriginSU_v4.2.5_35292-universal-release.apk",
+      "description": "KazeSU 早期版本（OriginSU）· 内核 UAPI 5 对应版本（v4.2.5）",
+      "branch": "sukisu",
+      "uapi": 5
+    },
+    {
+      "id": "originsu_421",
+      "name": "OriginSU",
+      "pkg": "com.originsu.manager",
+      "repo": "KazeSU/KazeSU",
+      "version": "v4.2.1",
+      "versionCode": 35187,
+      "size": 17003757,
+      "sha256": "a18809e9114a67b2289a594d6ac9a12e7d97ce97195d9ab8fc8ffabf33cf2386",
+      "apkUrl": "https://github.com/KazeSU/KazeSU/releases/download/v4.2.1/OriginSU_v4.2.1_35187-universal-release.apk",
+      "description": "KazeSU 早期版本（OriginSU）· 内核 UAPI 4 对应版本（v4.2.1 预发布）",
+      "branch": "sukisu",
+      "uapi": 4
+    },
+    {
       "id": "makosu",
       "name": "MakoSU",
       "pkg": "com.makosu.manager",
@@ -116,6 +228,20 @@
       "uapi": 6
     },
     {
+      "id": "yukisu_170",
+      "name": "YukiSU",
+      "pkg": "com.anatdx.yukisu",
+      "repo": "Rouyashiki/YukiSU",
+      "version": "v1.7.0",
+      "versionCode": 10397,
+      "size": 11425067,
+      "sha256": "f1ea405f3a9226036af5b0f1efbdfea985508aa2ff0e95e40b1761ea58dd4f43",
+      "apkUrl": "https://github.com/Rouyashiki/YukiSU/releases/download/v1.7.0/YukiSU_v1.7.0_10397-arm64-v8a-release.apk",
+      "description": "YukiSU · 内核 UAPI 4 对应版本（v1.7.0）",
+      "branch": "sukisu",
+      "uapi": 4
+    },
+    {
       "id": "apatch",
       "name": "APatch",
       "pkg": "me.bmax.apatch",
@@ -140,20 +266,6 @@
       "apkUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
       "description": "Magisk 官方 · 用户态 root（非内核 KSU 方案）",
       "branch": "magisk"
-    },
-    {
-      "id": "sukisu_ultra",
-      "name": "SukiSU Ultra",
-      "pkg": "com.sukisu.ultra",
-      "repo": "SukiSU-Ultra/SukiSU-Ultra",
-      "version": "v4.3.0-r2",
-      "versionCode": 41150,
-      "size": 20131351,
-      "sha256": "6fe64e7bcf9fd768c58f46afea2f27ee9fb85d2783472a7e81334df21e700636",
-      "apkUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mgr-sukisu_ultra/sukisu_ultra.apk",
-      "description": "SukiSU Ultra · 内核 UAPI 6 专用管理器（与 UAPI6 内核 ko 精确匹配）",
-      "branch": "sukisu",
-      "uapi": 6
     }
   ]
 }
