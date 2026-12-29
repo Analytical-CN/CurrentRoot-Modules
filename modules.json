@@ -141,17 +141,17 @@
     {
       "id": "route3",
       "name": "PD1981 43499",
-      "version": "1.0.3",
-      "versionCode": 10003,
+      "version": "1.0.15",
+      "versionCode": 10015,
       "author": "Analytical-CN",
-      "description": "iQOO Neo3（V1981A / PD1981 · 内核 4.19.125-perf+）：CVE-2026-43499 临时 root + KernelSU；Permissive 链，收尾将 getenforce 伪装为 Enforcing。",
+      "description": "iQOO Neo3（V1981A / PD1981 · 内核 4.19.125-perf+）：CVE-2026-43499 内核提权 + 标准 KernelSU 底座（devok = KernelSU v3.3.1 32680 / uapi 5，与官方 KernelSU v3.3.1 管理器原生匹配，无需改 uapi；可选 fix_uapi=1 uapi_target=6 兼容 uapi6 管理器）+ neo3ksu.ko（ksu/ksu_file 策略注入、selinux_hide(4) feature + 4.19 钩子、补 do_set_init_pgrp 防 Oops）。提权收尾 Permissive 真态 + fake_enforce 显示 Enforcing（vivo 原厂策略下真实 Enforcing 会使 shell/管理器无法访问 /data/adb）。 1.0.15：方案根钩子改名 finish.sh（旧 service.sh 骨架仍兼容一个版本）；plan.prop 声明 ksu_uapi_compat=5,6（骨架加载期按已装 ksud 的 uapi 自动选择原生 5 或 fix_uapi=1 uapi_target=6）。 1.0.14：route3 明确留在 Permissive 路线（与捐赠版 neo3hide 的真 Enforcing / 隐藏底座 / kernel_umount 等新能力分离）：回退 1.0.12–1.0.13 的 Enforcing 终态与扩展 feature，neo3ksu.ko 回到 1.0.5 基线（selinux_hide(4) + 策略注入）；保留 P1 崩溃修复（mxfix.ko 代理 devok 的 mutex 0x30 布局溢出，防 ksu_load_allow_list/ksu_prune_allowlist Oops，mgr_scan=1）。",
       "cve": "CVE-2026-43499",
       "model": "V1981A|PD1981",
       "kernel": "4.19.125-perf+*",
       "spec": "cve-2026-43499-route3",
       "strategy": "spec",
-      "size": 4091312,
-      "sha256": "7ddde0cb746fbbd6c37f64a4af2d5f3012054ad39e9a3e5919ca596de501ca03",
+      "size": 4267214,
+      "sha256": "6cb27ef40214f6e21ab104739b751863b4be3094f6aef4030806531e4016c62f",
       "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/route3.zip",
       "updateJson": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-route3/update_route3.json"
     }
