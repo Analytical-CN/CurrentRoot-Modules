@@ -453,8 +453,8 @@
       "brand": "honor",
       "spec": "cve-2026-99235-lateload",
       "strategy": "spec",
-      "size": 1367335,
-      "sha256": "8523e7192c142d5e1eeb71cc723e715d576b53c87e61c310427712d65379ad6a",
+      "size": 1367350,
+      "sha256": "7765549847180301130275a3208e260d807eab133b26661163647ebd04f2f634",
       "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ek99235/ek99235.zip",
       "updateJson": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-ek99235/update_ek99235.json"
     },
@@ -586,8 +586,8 @@
       "brand": "honor",
       "spec": "cve-2026-98260-fake",
       "strategy": "spec",
-      "size": 207433,
-      "sha256": "c6d5a5e632a3ad7c8885af90f7df3360a00e14aa4742be577da8eddaefb4442c",
+      "size": 207447,
+      "sha256": "7cf4e6b07e6d8db7b4d6e66249689c5b00a0c8227915256abdafcbdbba28b022",
       "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-extractkit/extractkit.zip",
       "updateJson": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-extractkit/update_extractkit.json"
     },
@@ -2790,8 +2790,8 @@
       "brand": "generic",
       "spec": "cve-2026-43499-ghostlock",
       "strategy": "spec",
-      "size": 669472,
-      "sha256": "02ca9f5650385d5812e395c14d25dcf87ee3fbe1e507f2a3cd548ccdf9a97465",
+      "size": 669490,
+      "sha256": "b7a97bde528240d36a828bfd48057349620e600d83b72a62e758b0d14a05832f",
       "zipUrl": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-gl_61145/gl_61145.zip",
       "updateJson": "https://github.com/Analytical-CN/CurrentRoot-Modules/releases/download/mod-gl_61145/update_gl_61145.json"
     },
